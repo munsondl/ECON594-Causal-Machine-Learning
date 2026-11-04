@@ -1,0 +1,34 @@
+scheme,model,n,share_removed,unseen_share_removed
+forward block 1 (weight tuned here),ridge,2589,0.7074044811176393,0.06439162705239387
+forward block 1 (weight tuned here),gbm,2589,0.726078215960501,0.22531699203313782
+forward block 1 (weight tuned here),blend,2589,0.7435603874773529,0.21157603570497763
+forward block 2 (weight tuned here),ridge,2589,0.7615561132751233,0.4921565882981115
+forward block 2 (weight tuned here),gbm,2589,0.7851429347455439,0.6169810089648357
+forward block 2 (weight tuned here),blend,2589,0.7967470736351034,0.5852743143715333
+forward block 3 (final holdout),ridge,2590,0.7921372089203461,0.4145537935276905
+forward block 3 (final holdout),gbm,2590,0.8146081141350642,0.41014734793213126
+forward block 3 (final holdout),blend,2590,0.8218050745695276,0.45712098614748964
+"final holdout, without fame features",ridge,2590,0.7921372089203461,0.4145537935276905
+"final holdout, without fame features",gbm,2590,0.815962213015871,0.40631006446687634
+"final holdout, without fame features",blend,2590,0.8230319892447473,0.4645196347844214
+"final holdout, recency half-life 30d",ridge,2590,0.7921372089203461,0.4145537935276905
+"final holdout, recency half-life 30d",gbm,2590,0.8221153533299275,0.3720719212493625
+"final holdout, recency half-life 30d",blend,2590,0.826635390879501,0.448806429988298
+random 5-fold CV (optimistic),ridge,12946,0.871769264227843,0.6775507071414228
+random 5-fold CV (optimistic),gbm,12946,0.8864536922817737,0.68349468346281
+random 5-fold CV (optimistic),blend,12946,0.8917413070656841,0.7090211679613609
+leave-artist-out CV: same model,ridge,12156,0.3665434197538383,0.3665434197538383
+leave-artist-out CV: same model,gbm,12156,0.3305212002141906,0.3305212002141906
+leave-artist-out CV: same model,blend,12156,0.42181521083974627,0.42181521083974627
+"leave-artist-out CV: same model, no fame",ridge,12156,0.3665434197538383,0.3665434197538383
+"leave-artist-out CV: same model, no fame",gbm,12156,0.3327714954167543,0.3327714954167543
+"leave-artist-out CV: same model, no fame",blend,12156,0.4183538746759192,0.4183538746759192
+leave-artist-out CV: artist-blind,ridge,12156,0.36479071305326993,0.36479071305326993
+leave-artist-out CV: artist-blind,gbm,12156,0.3636053039884982,0.3636053039884982
+leave-artist-out CV: artist-blind,blend,12156,0.44033475427200464,0.44033475427200464
+"leave-artist-out CV: artist-blind, no fame",ridge,12156,0.36479071305326993,0.36479071305326993
+"leave-artist-out CV: artist-blind, no fame",gbm,12156,0.3201763205803292,0.3201763205803292
+"leave-artist-out CV: artist-blind, no fame",blend,12156,0.4235064630701493,0.4235064630701493
+"final holdout, with unseen-artist model",ridge,2590,0.7909954448803889,0.3689224424240669
+"final holdout, with unseen-artist model",gbm,2590,0.8152940145184355,0.4375598080555918
+"final holdout, with unseen-artist model",blend,2590,0.8220962345464686,0.46875738620053187

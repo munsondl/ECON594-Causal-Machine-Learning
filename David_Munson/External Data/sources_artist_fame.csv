@@ -1,0 +1,5 @@
+variable,measures,source,date_collected
+has_wiki / wiki_title,Whether the artist has an English Wikipedia article (and which one),"Wikipedia search API, https://en.wikipedia.org/w/api.php",2026-11-04
+wiki_length,Length of the artist's Wikipedia article in bytes,"Wikipedia API (prop=info), https://en.wikipedia.org/w/api.php",2026-11-04
+wiki_pageviews,"Average monthly pageviews of the article, 20230101-20230930","Wikimedia Pageviews API, https://wikimedia.org/api/rest_v1/",2026-11-04
+aic_count,Artworks in the Art Institute of Chicago collection attributed to this artist,"Art Institute of Chicago API, https://api.artic.edu/api/v1/artworks/search",2026-11-04
